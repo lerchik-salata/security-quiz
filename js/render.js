@@ -13,6 +13,7 @@ function updateHeader() {
   stepCounterEl.textContent = onQuestionStep
     ? `${state.step + 1} / ${QUESTIONS.length}`
     : '';
+  stepCounterEl.hidden = !onQuestionStep;
   progressFillEl.style.width = `${Math.round((state.step / 3) * 100)}%`;
 }
 
